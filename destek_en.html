@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Kirametre Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f5f7fa;
+      --surface: #fff;
+      --text: #182333;
+      --muted: #475569;
+      --link: #0756a4;
+      --border: #d5dee9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #101723;
+        --surface: #182231;
+        --text: #edf3fb;
+        --muted: #c0ccdb;
+        --link: #9bceff;
+        --border: #405269;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.65 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    .page { width: min(100% - 2rem, 48rem); margin: 2rem auto; }
+    header, main { padding: clamp(1rem, 4vw, 2rem); }
+    main { background: var(--surface); border: 1px solid var(--border); border-radius: 1rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+    nav a { display: inline-block; padding-block: .5rem; }
+    h1, h2, h3 { line-height: 1.25; }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin: .75rem 0 .5rem; }
+    h2 { font-size: 1.35rem; }
+    h3 { font-size: 1.05rem; }
+    p { margin: .5rem 0 1rem; }
+    section + section { margin-top: 1.75rem; }
+    a { color: var(--link); text-underline-offset: .18em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    footer { padding: 1rem; color: var(--muted); }
+    footer p { margin: 0; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <nav aria-label="Page links">
+        <a href="destek_tr.html" lang="tr" hreflang="tr">Türkçe</a>
+        <a href="gizlilik_en.html">Privacy Policy</a>
+      </nav>
+      <h1>Kirametre Support</h1>
+      <p>Kirametre is a rent tracking app for tenants and landlords in Türkiye.</p>
+    </header>
+    <main>
+      <section>
+        <h2>Contact us</h2>
+        <p><a href="mailto:furking.support@gmail.com">furking.support@gmail.com</a></p>
+        <p>Include the app version (if known), your phone model and a short description of the issue. Avoid sharing personal details such as property names, IBANs or phone numbers. We usually aim to reply within a few business days.</p>
+      </section>
+      <section>
+        <h2>Frequently asked questions</h2>
+        <h3>Do I need an account?</h3>
+        <p>Kirametre does not require an account. Your rent and expense records are stored on your device and are not synced to Kirametre servers.</p>
+        <h3>What should I do before switching phones?</h3>
+        <p>Export a JSON backup from Settings and restore it on the new phone. The backup is unencrypted. Keep receipt, bill and home photos and document vault files separately. For Premium, restore purchases with the same Apple Account.</p>
+        <h3>How does the rent increase calculation work?</h3>
+        <p>It uses the information you enter and the 12-month average Türkiye CPI rates available in the app. Calculations and document templates are for information only and do not constitute legal advice. Check your lease and current law before acting.</p>
+        <h3>What does Premium include?</h3>
+        <p>Tenant Premium and Landlord Premium are auto-renewing subscriptions when purchases are enabled. The free version lets you add one property per role. Depending on the plan, Premium unlocks features such as more properties, expense charts and PDF statements. Landlord Premium includes Tenant Premium features. The purchase screen shows the applicable price, billing period and any trial you qualify for.</p>
+        <h3>How do I cancel my subscription?</h3>
+        <p>On iPhone, go to Settings → your name → Subscriptions → Kirametre → Cancel Subscription. You can also use the subscription management link on the Kirametre Premium screen. To avoid renewal, cancel at least 24 hours before the current period or trial ends. Premium access continues through the paid period and your local records are kept. Apple handles payments and refunds. <a href="https://reportaproblem.apple.com/">Request a refund from Apple</a>.</p>
+        <h3>My Premium purchase is missing. What should I do?</h3>
+        <p>Sign in with the Apple Account you used to purchase Premium. Tap Restore Purchases on the Premium screen. If the issue persists, email us.</p>
+        <h3>How do I delete my data?</h3>
+        <p>You can delete individual records in the app. Deleting a property removes its associated contracts, payments, rent increases, deposits, bills, vault and handover records. The app attempts to delete associated local file copies. Delete homes from the comparison screen separately. Whether local data is removed when you uninstall the app depends on the operating system. Manage shared files and system backups where they are stored. Email us with privacy requests about purchase data.</p>
+        <h3>Why am I not getting notifications?</h3>
+        <p>On iPhone, check notification permission under Settings → Notifications → Kirametre. Focus mode and device settings can affect when and where notifications appear.</p>
+        <h3>What if Face ID or the app lock is not working?</h3>
+        <p>Check your device’s screen lock and biometric settings. If you use Face ID, check that Kirametre has permission to use it. Your device authenticates you and gives the app the result. Kirametre cannot access your face or fingerprint data.</p>
+      </section>
+      <section>
+        <h2>Privacy and terms</h2>
+        <ul>
+          <li><a href="gizlilik_en.html">Kirametre Privacy Policy</a></li>
+          <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s standard license agreement</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <p>© 2026 Mehmet Furkan Bayrak (MFB Studio)</p>
+    </footer>
+  </div>
+</body>
+</html>

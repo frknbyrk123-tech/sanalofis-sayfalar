@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Kirametre Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f5f7fa;
+      --surface: #fff;
+      --text: #182333;
+      --muted: #475569;
+      --link: #0756a4;
+      --border: #d5dee9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #101723;
+        --surface: #182231;
+        --text: #edf3fb;
+        --muted: #c0ccdb;
+        --link: #9bceff;
+        --border: #405269;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.65 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    .page { width: min(100% - 2rem, 48rem); margin: 2rem auto; }
+    header, main { padding: clamp(1rem, 4vw, 2rem); }
+    main { background: var(--surface); border: 1px solid var(--border); border-radius: 1rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+    nav a { display: inline-block; padding-block: .5rem; }
+    h1, h2, h3 { line-height: 1.25; }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin: .75rem 0 .5rem; }
+    h2 { font-size: 1.35rem; }
+    h3 { font-size: 1.05rem; }
+    p { margin: .5rem 0 1rem; }
+    section + section { margin-top: 1.75rem; }
+    a { color: var(--link); text-underline-offset: .18em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    footer { padding: 1rem; color: var(--muted); }
+    footer p { margin: 0; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <nav aria-label="Page links">
+        <a href="gizlilik_tr.html" lang="tr" hreflang="tr">Türkçe</a>
+        <a href="destek_en.html">Support</a>
+      </nav>
+      <h1>Kirametre Privacy Policy</h1>
+      <p>This policy explains how Kirametre handles user data in its mobile app.</p>
+    </header>
+    <main>
+      <section>
+        <h2>Records on your device</h2>
+        <p>Kirametre does not require an account. Property, lease, tenant, payment, rent increase, deposit and bill records you enter to track rent and expenses are stored in the app’s storage on your device. They can include names, phone numbers, addresses, amounts, subscriber numbers or notes. These records are not synced to Kirametre servers. An optional recipient IBAN is stored on your device, included in unencrypted JSON backups and written to the clipboard when you choose Copy. Depending on device settings, other apps or synced devices may access the clipboard. System backup coverage depends on your device and backup settings.</p>
+      </section>
+      <section>
+        <h2>Photos, document vault and handover records</h2>
+        <p>Camera access is requested if you choose to photograph a receipt, bill or document. The operating system may request photo library access when you add receipt, bill or home photos. For home comparisons, you select photos from your library. You can add photos or PDFs to the document vault using the system picker. The app keeps a local copy of the selected file and does not upload it to our servers. Handover records can include photo descriptions and references. Add the actual photo file separately to the property’s vault.</p>
+      </section>
+      <section>
+        <h2>Backups and sharing</h2>
+        <p>Unencrypted JSON backups may contain document details and notes, handover records and home comparison records. Vault files, receipt, bill and home photos, and their local file paths are excluded. Confirming a restore replaces existing records covered by the backup. Some properties may be skipped due to plan limits. You choose the destination when sharing a backup, document, PDF, CSV or text. You can also copy correspondence to the clipboard. Exported files may remain at the destination you choose.</p>
+      </section>
+      <section>
+        <h2>Notifications, sounds and the Android widget</h2>
+        <p>If you grant permission, reminders are scheduled on your device. The app does not register with a remote notification service. Notifications may show the property name, payment amount or bill category. Device settings control lock screen visibility. The app plays bundled feedback and reminder sounds. It does not use the microphone or record audio. If you add the Android payment widget, the next payment date may appear on your home screen. The widget hides the amount when app lock is enabled.</p>
+      </section>
+      <section>
+        <h2>App lock</h2>
+        <p>If you enable app lock, your device authenticates you. It may ask for your screen lock passcode or pattern. Kirametre receives the authentication result and has no access to fingerprint or face data. App lock protects access to the screen and does not add encryption to local records or files. Removing the device screen lock disables app lock. The app may open if device authentication is repeatedly unavailable.</p>
+      </section>
+      <section>
+        <h2>Premium purchases</h2>
+        <p>If the build includes a store key and the native purchase module, Kirametre uses RevenueCat to manage and restore subscriptions. In that case, RevenueCat processes a randomly generated user ID and purchase information (such as plan, date and subscription status) when the app starts and during purchase or restore operations. This data is used for subscription features and purchase statistics. RevenueCat can see the connection’s source IP address. Kirametre does not send your name, email address, rent records or photos to this service. The relevant store (Apple on iOS) handles payment details. Kirametre cannot access your card details.</p>
+      </section>
+      <section>
+        <h2>Error reports and rate tables</h2>
+        <p>If the build is configured for Sentry error reporting, JavaScript error events may be sent to Sentry for diagnosis. Event content is limited to the event ID, time, a fixed error label and, when available, the code line, column and bundle filename. Sentry may process the connection’s source IP address. Native crash monitoring and automatic session tracking are disabled. If a remote rate table URL is configured, the app requests the table without including rent records. The rate server can see the connection’s source IP address. Without a remote URL, the app uses its bundled or cached table.</p>
+      </section>
+      <section>
+        <h2>Advertising and tracking</h2>
+        <p>Kirametre does not show ads, use an advertising identifier or track you across other apps or websites. It does not send your rent records or in-app behavior for advertising or usage analytics.</p>
+      </section>
+      <section>
+        <h2>Deletion and retention</h2>
+        <p>You can delete your records in the app. Deleting a property removes associated records and the app attempts to delete associated local file copies. Home comparison records are deleted separately. Whether uninstalling the app removes local data depends on the operating system. You manage shared copies and system backups where they are stored. You can use the email address below to request deletion of data related to purchases or error reports.</p>
+      </section>
+      <section>
+        <h2>Privacy requests and contact</h2>
+        <p>The publisher is Mehmet Furkan Bayrak (MFB Studio). You can email <a href="mailto:furking.support@gmail.com">furking.support@gmail.com</a> to ask how your data is processed, request access, correction or deletion, or raise other privacy questions. When you email us, we use your email address and the information in your message to respond to your request.</p>
+      </section>
+    </main>
+    <footer>
+      <p>© 2026 Mehmet Furkan Bayrak (MFB Studio)</p>
+    </footer>
+  </div>
+</body>
+</html>

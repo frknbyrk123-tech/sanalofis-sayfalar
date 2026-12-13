@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Kirametre Destek</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f5f7fa;
+      --surface: #fff;
+      --text: #182333;
+      --muted: #475569;
+      --link: #0756a4;
+      --border: #d5dee9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #101723;
+        --surface: #182231;
+        --text: #edf3fb;
+        --muted: #c0ccdb;
+        --link: #9bceff;
+        --border: #405269;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.65 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    .page { width: min(100% - 2rem, 48rem); margin: 2rem auto; }
+    header, main { padding: clamp(1rem, 4vw, 2rem); }
+    main { background: var(--surface); border: 1px solid var(--border); border-radius: 1rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+    nav a { display: inline-block; padding-block: .5rem; }
+    h1, h2, h3 { line-height: 1.25; }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin: .75rem 0 .5rem; }
+    h2 { font-size: 1.35rem; }
+    h3 { font-size: 1.05rem; }
+    p { margin: .5rem 0 1rem; }
+    section + section { margin-top: 1.75rem; }
+    a { color: var(--link); text-underline-offset: .18em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    footer { padding: 1rem; color: var(--muted); }
+    footer p { margin: 0; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <nav aria-label="Sayfa bağlantıları">
+        <a href="destek_en.html" lang="en" hreflang="en">English</a>
+        <a href="gizlilik_tr.html">Gizlilik Politikası</a>
+      </nav>
+      <h1>Kirametre Destek</h1>
+      <p>Kirametre, Türkiye’deki kiracılar ve ev sahipleri için bir kira takibi uygulamasıdır.</p>
+    </header>
+    <main>
+      <section>
+        <h2>Bize ulaş</h2>
+        <p><a href="mailto:furking.support@gmail.com">furking.support@gmail.com</a></p>
+        <p>E-postana uygulama sürümünü (biliyorsan), telefon modelini ve sorunun kısa bir açıklamasını ekle. Mülk adı, IBAN veya telefon numarası gibi kişisel bilgileri paylaşma. Genellikle birkaç iş günü içinde yanıt vermeye çalışırız.</p>
+      </section>
+      <section>
+        <h2>Sık sorulan sorular</h2>
+        <h3>Hesap açmam gerekiyor mu?</h3>
+        <p>Kirametre hesap istemez. Kira ve gider kayıtların cihazında tutulur ve Kirametre sunucularına eşitlenmez.</p>
+        <h3>Telefonumu değiştirmeden önce ne yapmalıyım?</h3>
+        <p>Ayarlar’dan JSON yedeği al ve yeni telefonda geri yükle. Yedek şifrelenmemiştir. Makbuz, fatura ve ev fotoğrafları ile belge kasasındaki dosyaları ayrıca sakla. Premium için aynı Apple Hesabı ile satın alımlarını geri yükle.</p>
+        <h3>Kira artışı hesabı nasıl çalışıyor?</h3>
+        <p>Hesap, girdiğin bilgilerle uygulamanın kullandığı Türkiye TÜFE 12 aylık ortalama oranlarına dayanır. Hesaplar ve belge şablonları bilgilendirme amaçlıdır, hukuki tavsiye değildir. İşlem yapmadan önce sözleşmeni ve güncel mevzuatı kontrol et.</p>
+        <h3>Premium neler sağlar?</h3>
+        <p>Kiracı Premium ve Ev Sahibi Premium, satın alma etkinleştirildiğinde otomatik yenilenen aboneliklerdir. Ücretsiz sürümde her rol için bir mülk eklenebilir. Premium, planına göre daha fazla mülk, gider grafikleri ve PDF dökümü gibi özellikleri açar. Ev Sahibi Premium, Kiracı Premium özelliklerini de içerir. Geçerli fiyatı, dönemi ve varsa uygun olduğun denemeyi satın alma ekranında görebilirsin.</p>
+        <h3>Aboneliğimi nasıl iptal ederim?</h3>
+        <p>iPhone’da Ayarlar → adın → Abonelikler → Kirametre → Aboneliği İptal Et yolunu izle. Kirametre’nin Premium ekranındaki abonelik yönetimi bağlantısını da kullanabilirsin. Yenilemeyi önlemek için mevcut dönem veya deneme bitmeden en az 24 saat önce iptal et. Satın aldığın dönem sonuna kadar Premium erişimin sürer ve yerel kayıtların korunur. Ödemeleri ve iadeleri Apple yönetir. <a href="https://reportaproblem.apple.com/">Apple’dan iade talep et</a>.</p>
+        <h3>Satın aldığım Premium görünmüyor. Ne yapmalıyım?</h3>
+        <p>Satın alımda kullandığın Apple Hesabı ile giriş yap. Premium ekranında Satın Alımları Geri Yükle’ye dokun. Sorun sürerse bize e-posta gönder.</p>
+        <h3>Verilerimi nasıl silerim?</h3>
+        <p>İlgili kaydı uygulamadan silebilirsin. Mülkü silmek, bağlı sözleşme, ödeme, artış, depozito, fatura, kasa ve tutanak kayıtlarını kaldırır. Uygulama ilişkili yerel dosya kopyalarını silmeye çalışır. Karşılaştırdığın evleri kendi ekranında sil. Uygulamayı kaldırdığında yerel verilerin silinmesi işletim sistemine bağlıdır. Dışarı paylaştığın dosyaları ve sistem yedeklerini saklandıkları yerden yönet. Satın alma bilgilerine ilişkin gizlilik talepleri için bize e-posta gönder.</p>
+        <h3>Bildirim gelmiyor. Ne yapmalıyım?</h3>
+        <p>iPhone’da Ayarlar → Bildirimler → Kirametre altında bildirim iznini kontrol et. Odak modu ve cihaz ayarları bildirimlerin ne zaman ve nerede göründüğünü etkileyebilir.</p>
+        <h3>Face ID veya uygulama kilidi çalışmıyor. Ne yapmalıyım?</h3>
+        <p>Cihazında ekran kilidi ve biyometri ayarlarını kontrol et. Face ID kullanıyorsan Kirametre için izin verildiğini doğrula. Kimliğini cihazın doğrular ve uygulama doğrulama sonucunu alır. Kirametre yüz veya parmak izi verisine erişmez.</p>
+      </section>
+      <section>
+        <h2>Gizlilik ve kullanım koşulları</h2>
+        <ul>
+          <li><a href="gizlilik_tr.html">Kirametre Gizlilik Politikası</a></li>
+          <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple standart lisans sözleşmesi</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <p>© 2026 Mehmet Furkan Bayrak (MFB Studio)</p>
+    </footer>
+  </div>
+</body>
+</html>

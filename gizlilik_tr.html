@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Kirametre Gizlilik Politikası</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f5f7fa;
+      --surface: #fff;
+      --text: #182333;
+      --muted: #475569;
+      --link: #0756a4;
+      --border: #d5dee9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #101723;
+        --surface: #182231;
+        --text: #edf3fb;
+        --muted: #c0ccdb;
+        --link: #9bceff;
+        --border: #405269;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.65 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    .page { width: min(100% - 2rem, 48rem); margin: 2rem auto; }
+    header, main { padding: clamp(1rem, 4vw, 2rem); }
+    main { background: var(--surface); border: 1px solid var(--border); border-radius: 1rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+    nav a { display: inline-block; padding-block: .5rem; }
+    h1, h2, h3 { line-height: 1.25; }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin: .75rem 0 .5rem; }
+    h2 { font-size: 1.35rem; }
+    h3 { font-size: 1.05rem; }
+    p { margin: .5rem 0 1rem; }
+    section + section { margin-top: 1.75rem; }
+    a { color: var(--link); text-underline-offset: .18em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    footer { padding: 1rem; color: var(--muted); }
+    footer p { margin: 0; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <nav aria-label="Sayfa bağlantıları">
+        <a href="gizlilik_en.html" lang="en" hreflang="en">English</a>
+        <a href="destek_tr.html">Destek</a>
+      </nav>
+      <h1>Kirametre Gizlilik Politikası</h1>
+      <p>Bu politika, Kirametre’nin mobil uygulamada kullanıcı verilerini nasıl işlediğini açıklar.</p>
+    </header>
+    <main>
+      <section>
+        <h2>Cihazdaki kayıtlar</h2>
+        <p>Kirametre hesap açmanı istemez. Kira ve gider takibi için girdiğin mülk, sözleşme, kiracı, ödeme, artış, depozito ve fatura kayıtları cihazındaki uygulama alanında tutulur. Kayıtlar ad, telefon, adres, tutar, abone numarası veya not içerebilir. Bu kayıtlar Kirametre sunucularına eşitlenmez. İsteğe bağlı alıcı IBAN’ı cihazda saklanır, şifrelenmemiş JSON yedeğine girer ve Kopyala seçeneğiyle panoya yazılır. Cihaz ayarlarına bağlı olarak başka uygulamalar veya eşitlenen cihazlar panoya erişebilir. Sistem yedeğinin kapsamı cihaz ve yedekleme ayarlarına bağlıdır.</p>
+      </section>
+      <section>
+        <h2>Fotoğraflar, belge kasası ve tutanaklar</h2>
+        <p>Makbuz, fatura veya belge fotoğrafı çekmeyi seçtiğinde kamera erişimi istenir. Makbuz, fatura ve ev fotoğrafı eklerken işletim sistemi galeri erişimi isteyebilir. Ev karşılaştırmasında galeriden seçim yaparsın. Belge kasasına sistem seçicisinden fotoğraf veya PDF ekleyebilirsin. Uygulama seçtiğin dosyanın yerel bir kopyasını tutar ve bu kopyayı sunucularımıza yüklemez. Teslim tutanağına fotoğraf açıklaması ve referansı yazabilirsin. Fotoğraf dosyasını mülkün kasasına ayrıca eklersin.</p>
+      </section>
+      <section>
+        <h2>Yedekleme ve paylaşım</h2>
+        <p>Şifrelenmemiş JSON yedeği, belge bilgileri ve notlar, teslim tutanakları ve ev karşılaştırma kayıtları içerebilir. Kasa dosyaları, makbuz, fatura ve ev fotoğrafları ile bunların yerel dosya yolları yedeğe girmez. Geri yüklemeyi onaylamak yedeğin kapsadığı mevcut kayıtları değiştirir. Plan sınırları nedeniyle bazı mülkler atlanabilir. Yedek, belge, PDF, CSV veya metin paylaşırken hedefi sen seçersin. Yazışma metnini panoya da kopyalayabilirsin. Dışa aktardığın dosyalar seçtiğin hedefte kalabilir.</p>
+      </section>
+      <section>
+        <h2>Bildirimler, sesler ve Android widget’ı</h2>
+        <p>İzin verirsen hatırlatmalar cihazında zamanlanır. Uygulama uzak bildirim hizmetine kaydolmaz. Mülk adı, ödeme tutarı veya fatura kategorisi bildirimde görünebilir. Kilit ekranındaki görünürlüğü cihaz ayarların belirler. Uygulama, paketindeki etkileşim ve hatırlatma seslerini çalar. Mikrofonu kullanmaz ve ses kaydetmez. Android’de ödeme widget’ını eklersen sıradaki ödeme tarihi ana ekranda görünebilir. Uygulama kilidi açıkken widget tutarı gizler.</p>
+      </section>
+      <section>
+        <h2>Uygulama kilidi</h2>
+        <p>Uygulama kilidini açarsan kimliğini cihazın doğrular. Cihaz gerektiğinde ekran kilidi parolasını veya desenini isteyebilir. Kirametre doğrulama sonucunu alır ve parmak izi ya da yüz verisine erişmez. Uygulama kilidi ekranı korur ve yerel kayıtlara veya dosyalara ek şifreleme uygulamaz. Cihaz ekran kilidi kaldırılırsa uygulama kilidi kapanır. Doğrulama sistemi art arda kullanılamazsa uygulama açılabilir.</p>
+      </section>
+      <section>
+        <h2>Premium satın alımları</h2>
+        <p>Mağaza anahtarı ve yerel satın alma modülü derlemede varsa Kirametre, abonelikleri yönetmek ve geri yüklemek için RevenueCat’i kullanır. Bu durumda uygulama açılışında ve satın alma veya geri yükleme işlemlerinde RevenueCat rastgele üretilen bir kullanıcı kimliği ve satın alma bilgilerini (plan, tarih ve abonelik durumu gibi) işler. Bu bilgiler abonelik işlevleri ve satın alma istatistikleri için kullanılır. RevenueCat bağlantının kaynak IP adresini görebilir. Kirametre bu hizmete adını, e-postanı, kira kayıtlarını veya fotoğraflarını göndermez. Ödeme bilgilerini ilgili mağaza (iOS’ta Apple) işler. Kirametre kart bilgilerine erişmez.</p>
+      </section>
+      <section>
+        <h2>Hata raporları ve oran tablosu</h2>
+        <p>Derlemede Sentry hata raporlaması yapılandırılmışsa JavaScript hata olayları tanılama için Sentry’ye gönderilebilir. Olay içeriği olay kimliği, zaman, sabit hata etiketi ve varsa kod satırı, sütunu ve paket dosyası adıyla sınırlıdır. Sentry, bağlantının kaynak IP adresini işleyebilir. Yerel çökme izleme ve otomatik oturum takibi kapalıdır. Uzak oran tablosu adresi yapılandırılmışsa uygulama kira kayıtlarını eklemeden tabloyu ister. Oran sunucusu bağlantının kaynak IP adresini görebilir. Uzak adres boşsa gömülü veya önbellekteki tablo kullanılır.</p>
+      </section>
+      <section>
+        <h2>Reklam ve takip</h2>
+        <p>Kirametre reklam göstermez, reklam kimliği kullanmaz ve seni başka uygulamalar veya siteler arasında takip etmez. Kira kayıtların ve uygulama içi davranışların reklam veya kullanım analitiği için gönderilmez.</p>
+      </section>
+      <section>
+        <h2>Silme ve saklama</h2>
+        <p>Kayıtlarını uygulamadan silebilirsin. Bir mülkü silmek ilişkili kayıtları kaldırır ve uygulama bağlı yerel dosya kopyalarını silmeye çalışır. Ev karşılaştırma kayıtları ayrıca silinir. Uygulamayı kaldırdığında yerel verilerin silinmesi işletim sistemine bağlıdır. Paylaşılan kopyaları ve sistem yedeklerini saklandıkları yerden yönetirsin. Satın alma veya hata raporlarına ilişkin silme talepleri için aşağıdaki e-posta adresini kullanabilirsin.</p>
+      </section>
+      <section>
+        <h2>Gizlilik talepleri ve iletişim</h2>
+        <p>Yayıncı Mehmet Furkan Bayrak (MFB Studio). Verilerinin işlenmesine ilişkin bilgi, erişim, düzeltme veya silme taleplerini ve diğer gizlilik sorularını <a href="mailto:furking.support@gmail.com">furking.support@gmail.com</a> adresine gönderebilirsin. Bize e-posta gönderdiğinde adresini ve mesajındaki bilgileri talebini yanıtlamak için kullanırız.</p>
+      </section>
+    </main>
+    <footer>
+      <p>© 2026 Mehmet Furkan Bayrak (MFB Studio)</p>
+    </footer>
+  </div>
+</body>
+</html>
